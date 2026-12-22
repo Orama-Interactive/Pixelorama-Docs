@@ -1,5 +1,5 @@
 ---
-title: "Pixelorama v1.2.4 is out"
+title: "Pixelorama v1.2.4 is out!"
 slug: pixelorama-1.2.4
 date: 2026-11-03
 authors: [Overloaded]
